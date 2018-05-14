@@ -17,6 +17,11 @@ Welcome to the dockerfile wiki!
 - https://github.com/jessfraz/dockerfiles
 
 
+## set for docker cloud: 
+
+- https://github.com/settings/connections/applications/8b6dc7da03f38fe914a3
+
+
 ## set docker hub config:
 
 - https://docs.docker.com/docker-hub/github/#github-organizations
