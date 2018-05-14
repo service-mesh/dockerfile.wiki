@@ -17,4 +17,12 @@ Welcome to the dockerfile wiki!
 - https://github.com/jessfraz/dockerfiles
 
 
+## set docker hub config:
+
+- https://docs.docker.com/docker-hub/github/#github-organizations
+
+
+
+
+
 
